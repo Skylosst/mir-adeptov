@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != site.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <style>
+    :root { color-scheme: light; background: #faf8f3; color: #302e29; }
+    * { box-sizing: border-box; }
+    body { margin: 0 auto; max-width: 52rem; padding: 0 clamp(1rem, 5vw, 3rem) 4rem; }
+    nav, th { font-family: "Source Sans 3", "Segoe UI", sans-serif; }
+    nav { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; padding: 1.1rem 0; border-bottom: 1px solid #cbc4b6; }
+    main { font: 1.15rem/1.65 "PT Serif", Georgia, serif; overflow-wrap: break-word; }
+    h1, h2, h3 { color: #283b42; line-height: 1.2; }
+    h1 { margin: 1em 0 .5em; font-size: clamp(2.2rem, 7vw, 3.3rem); }
+    h2 { margin: 1.7em 0 .6em; font-size: 1.65rem; }
+    h3 { margin: 1.5em 0 .5em; }
+    a { color: #245866; text-underline-offset: .16em; }
+    a:hover { color: #793f25; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    img { display: block; max-width: 100%; height: auto; margin: 1.2em auto; }
+    table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: .95em; }
+    th, td { padding: .45em .65em; border: 1px solid #cbc4b6; text-align: left; vertical-align: top; }
+    th { background: #eae6db; }
+    li + li { margin-top: .35em; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Навигация по справочнику">
+    <a href="{{ '/' | relative_url }}#оглавление">Оглавление</a>
+    <a href="{{ '/Для_авторов.html' | relative_url }}">Для авторов</a>
+    <a href="https://github.com/Skylosst/mir-adeptov/discussions">Обсуждения</a>
+  </nav>
+  <main>{{ content }}</main>
+</body>
+</html>

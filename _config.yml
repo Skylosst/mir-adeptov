@@ -1,0 +1,10 @@
+title: Мир адептов
+description: Космология, первородная магия и цивилизация исследователей
+lang: ru
+kramdown:
+  input: GFM
+titles_from_headings:
+  strip_title: false
+exclude:
+  - AGENTS.md
+  - Черновики/
